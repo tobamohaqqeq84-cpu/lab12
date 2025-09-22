@@ -36,7 +36,7 @@ int main() {
     for (int val : calories) cout << val << " ";
     cout << endl;
 
-    // accessing specific values
+    // printing some specific values
     cout << "3. Day 3 calories (using at()): " << calories.at(2) << endl;
     cout << "4. Day 3 calories (using []): " << calories[2] << endl;
     cout << "5. First day: " << calories.front() << endl;
@@ -56,8 +56,8 @@ int main() {
     for (int val : calories) cout << val << " ";
     cout << endl;
 
-    // try to find a certain calorie value (ex: 500)
-    int target = 500;
+    // try to find a certain calorie value (ex: 500) (final value.)
+    int target = 500; 
     auto it = find(calories.begin(), calories.end(), target);
     cout << "11. Value " << target;
     if (it != calories.end())
